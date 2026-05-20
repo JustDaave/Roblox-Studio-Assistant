@@ -1,0 +1,67 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6">
+  <diagram name="Page-1" id="Of4etCHl85LyW8ys_Eji">
+    <mxGraphModel dx="1678" dy="989" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="5r1NpkoqzLnmHpeMnCJ_-11" edge="1" parent="1" source="5r1NpkoqzLnmHpeMnCJ_-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="5r1NpkoqzLnmHpeMnCJ_-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5r1NpkoqzLnmHpeMnCJ_-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="START" vertex="1">
+          <mxGeometry height="80" width="80" x="40" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="5r1NpkoqzLnmHpeMnCJ_-12" edge="1" parent="1" source="5r1NpkoqzLnmHpeMnCJ_-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="5r1NpkoqzLnmHpeMnCJ_-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5r1NpkoqzLnmHpeMnCJ_-2" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="Intent Classifier" vertex="1">
+          <mxGeometry height="80" width="80" x="150" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="5r1NpkoqzLnmHpeMnCJ_-13" edge="1" parent="1" source="5r1NpkoqzLnmHpeMnCJ_-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="5r1NpkoqzLnmHpeMnCJ_-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5r1NpkoqzLnmHpeMnCJ_-3" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="Asset Type Router" vertex="1">
+          <mxGeometry height="80" width="80" x="270" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="5r1NpkoqzLnmHpeMnCJ_-14" edge="1" parent="1" source="5r1NpkoqzLnmHpeMnCJ_-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="5r1NpkoqzLnmHpeMnCJ_-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5r1NpkoqzLnmHpeMnCJ_-4" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="Task Planner" vertex="1">
+          <mxGeometry height="80" width="80" x="385" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="5r1NpkoqzLnmHpeMnCJ_-15" edge="1" parent="1" source="5r1NpkoqzLnmHpeMnCJ_-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="5r1NpkoqzLnmHpeMnCJ_-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5r1NpkoqzLnmHpeMnCJ_-5" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="Tool Selector" vertex="1">
+          <mxGeometry height="80" width="80" x="540" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="5r1NpkoqzLnmHpeMnCJ_-16" edge="1" parent="1" source="5r1NpkoqzLnmHpeMnCJ_-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="5r1NpkoqzLnmHpeMnCJ_-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5r1NpkoqzLnmHpeMnCJ_-6" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="Tool Execution" vertex="1">
+          <mxGeometry height="80" width="80" x="540" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="5r1NpkoqzLnmHpeMnCJ_-17" edge="1" parent="1" source="5r1NpkoqzLnmHpeMnCJ_-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="5r1NpkoqzLnmHpeMnCJ_-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5r1NpkoqzLnmHpeMnCJ_-7" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="Validator" vertex="1">
+          <mxGeometry height="80" width="80" x="540" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="5r1NpkoqzLnmHpeMnCJ_-18" edge="1" parent="1" source="5r1NpkoqzLnmHpeMnCJ_-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="5r1NpkoqzLnmHpeMnCJ_-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5r1NpkoqzLnmHpeMnCJ_-8" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="Formatter" vertex="1">
+          <mxGeometry height="80" width="80" x="540" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="5r1NpkoqzLnmHpeMnCJ_-19" edge="1" parent="1" source="5r1NpkoqzLnmHpeMnCJ_-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="5r1NpkoqzLnmHpeMnCJ_-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5r1NpkoqzLnmHpeMnCJ_-9" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="Save Asset Node" vertex="1">
+          <mxGeometry height="80" width="80" x="540" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="5r1NpkoqzLnmHpeMnCJ_-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="END" vertex="1">
+          <mxGeometry height="80" width="80" x="680" y="780" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
